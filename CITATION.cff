@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this tool, please cite it as below."
+title: "G+2 RC Frame: 3D Analysis and Design Viewer"
+type: software
+authors:
+  - family-names: Shaik
+    given-names: Fahimuddin
+license: MIT
+repository-code: "https://github.com/fahim6285/g2-rc-frame-viewer"
+url: "https://fahim6285.github.io/g2-rc-frame-viewer/"
+date-released: 2026-12-14
